@@ -175,9 +175,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Modules ---
   new Gallery();
-  new MusicPlayer();
+  const musicPlayer = new MusicPlayer({ volume: 0.28 });
   new RSVPForm();
   new GuestBook();
+
+  // Trigger gentle music fade-in when "Buka Undangan" is clicked
+  openInvitationBtn?.addEventListener('click', () => {
+    musicPlayer.play();
+  });
 
   // --- Copy to Clipboard (Gift) ---
   document.querySelectorAll('.copy-btn').forEach(btn => {

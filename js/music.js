@@ -3,14 +3,17 @@
    ============================================ */
 
 class MusicPlayer {
-  constructor() {
+  constructor(options = {}) {
     this.audio = document.getElementById('bg-music');
     this.btn = document.getElementById('music-toggle');
     this.isPlaying = false;
     this.isAvailable = true;
     this.hasInteracted = false;
+    this.targetVolume = options.volume ?? 0.28;
+    this.fadeInterval = null;
 
     if (!this.audio || !this.btn) return;
+    this.audio.volume = this.targetVolume;
     this.init();
   }
 
@@ -40,18 +43,44 @@ class MusicPlayer {
     document.addEventListener('touchstart', autoPlay, { once: true });
   }
 
+  fadeIn() {
+    if (this.fadeInterval) clearInterval(this.fadeInterval);
+    this.audio.volume = 0;
+    const step = 0.02;
+    this.fadeInterval = setInterval(() => {
+      if (!this.isPlaying) {
+        clearInterval(this.fadeInterval);
+        this.fadeInterval = null;
+        return;
+      }
+      const nextVol = Math.min(this.audio.volume + step, this.targetVolume);
+      this.audio.volume = nextVol;
+      if (nextVol >= this.targetVolume) {
+        clearInterval(this.fadeInterval);
+        this.fadeInterval = null;
+      }
+    }, 120);
+  }
+
   play() {
-    if (!this.isAvailable) return;
+    if (!this.isAvailable || this.isPlaying) return;
+    this.hasInteracted = true;
+    this.audio.volume = 0;
     this.audio.play().then(() => {
       this.isPlaying = true;
       this.btn.classList.add('playing');
       this.btn.setAttribute('aria-label', 'Jeda musik latar');
+      this.fadeIn();
     }).catch(() => {
       this.isPlaying = false;
     });
   }
 
   pause() {
+    if (this.fadeInterval) {
+      clearInterval(this.fadeInterval);
+      this.fadeInterval = null;
+    }
     this.audio.pause();
     this.isPlaying = false;
     this.btn.classList.remove('playing');

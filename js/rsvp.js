@@ -8,7 +8,7 @@ class RSVPForm {
     this.successEl = document.getElementById('rsvp-success');
     this.errorEl = document.getElementById('rsvp-error');
     this.resetBtn = document.getElementById('rsvp-reset-btn');
-    this.waNumber = '6285345678755';
+    this.waNumber = '6281933355541';
     this.coupleName = 'Bahrani & Afrida';
 
     if (!this.form) return;
