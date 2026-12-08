@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Undangan Akad Nikah Bahrani, S.Tr.T., S.Kom. & apt. Afrida Noor Hani, S.Farm. — Minggu, 20 Desember 2026.">
+  <meta name="theme-color" content="#B89352">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Undangan Akad Nikah — Bahrani & Afrida">
+  <meta property="og:description" content="Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Anda menghadiri Akad Nikah Bahrani & Afrida pada 20 Desember 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/couple/simanisstudio_-_gs_afrida_2.jpg">
+
+  <title>Bahrani & Afrida — Undangan Akad Nikah</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/images/couple/simanisstudio_-_gs_afrida_2.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <!-- ====== OPENING INVITATION COVER ====== -->
+  <div id="loading-screen" role="dialog" aria-modal="true" aria-label="Pembuka Undangan">
+    <img class="loading-bg-image" src="assets/images/couple/simanisstudio_-_gs_afrida_2.jpg" alt="" width="1400" height="933" loading="eager" decoding="async" aria-hidden="true">
+    <div class="loading-overlay" aria-hidden="true"></div>
+    <div class="loading-content">
+      <p class="cover-bismillah" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+      <p class="cover-kicker">Undangan Akad Nikah</p>
+      <div class="loading-text">Bahrani &amp; Afrida</div>
+      <p class="cover-date">20 · Desember · 2026</p>
+      <div class="loading-brush" aria-hidden="true"></div>
+      <p id="guest-greeting">
+        Kepada Yth. Bapak/Ibu/Saudara/i
+        <span id="guest-name">Tamu Undangan</span>
+      </p>
+      <button id="open-invitation-btn" class="btn" type="button">Buka Undangan</button>
+    </div>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav id="navbar" aria-label="Navigasi utama">
+    <div class="nav-container">
+      <a href="#opening" class="nav-logo" aria-label="Beranda Bahrani & Afrida">B &amp; A</a>
+      <div class="nav-links">
+        <a href="#opening">Beranda</a>
+        <a href="#couple">Mempelai</a>
+        <a href="#wedding-details">Akad Nikah</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#location">Lokasi</a>
+        <a href="#gift">Tanda Kasih</a>
+      </div>
+      <button class="hamburger" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu" aria-label="Navigasi seluler">
+    <a href="#opening">Beranda</a>
+    <a href="#couple">Mempelai</a>
+    <a href="#our-story">Kisah Kami</a>
+    <a href="#wedding-details">Akad Nikah</a>
+    <a href="#gallery">Galeri</a>
+    <a href="#rsvp">RSVP</a>
+    <a href="#location">Lokasi</a>
+    <a href="#gift">Tanda Kasih</a>
+  </div>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section id="opening">
+    <div class="hero-bg">
+      <img class="hero-bg-ambient" src="assets/images/couple/simanisstudio_-_gs_afrida_2.jpg" alt="" width="1400" height="933" loading="eager" decoding="async" aria-hidden="true">
+      <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/couple/simanisstudio_-_gs_afrida_2.jpg" aria-hidden="true">
+        <source src="assets/asli/lv_7694883855504887046_20261124155229.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <p class="hero-invitation-label">Walimatul &lsquo;Urs &middot; Akad Nikah</p>
+      <h1 class="hero-names">
+        Bahrani <span class="hero-ampersand">&amp;</span> Afrida
+      </h1>
+      <p class="hero-date">Minggu, 20 Desember 2026</p>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span>Gulir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ====== MUQADDIMAH / ISLAMIC QUOTE ====== -->
+  <section id="muqaddimah" aria-label="Muqaddimah dan Ayat Suci">
+    <div class="container">
+      <div class="editorial-quote-box gsap-reveal-up">
+        <svg class="islamic-ornament" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="11" y="11" width="26" height="26" stroke="currentColor" stroke-width="1.2"/>
+          <rect x="11" y="11" width="26" height="26" transform="rotate(45 24 24)" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="24" cy="24" r="3" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+        <p class="bismillah-arabic" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+        <blockquote class="quran-verse">
+          &ldquo;Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.&rdquo;
+        </blockquote>
+        <p class="quran-ref">QS. Ar-Rum : 21</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== COUPLE PROFILE ====== -->
+  <section id="couple">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Assalamualaikum Wr. Wb.</span>
+        <h2>Mempelai Berbahagia</h2>
+        <div class="divider"></div>
+      </div>
+      <p class="couple-intro gsap-reveal-up">
+        Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri dan memberikan doa restu pada acara Akad Nikah kami:
+      </p>
+      <div class="couple-grid gsap-reveal-up">
+        <article class="couple-card">
+          <div class="couple-photo-arch">
+            <img src="assets/images/couple/simanisstudio_-_gd_afrida_cowo.jpg" alt="Potret Bahrani" width="933" height="1400" loading="lazy" decoding="async">
+          </div>
+          <p class="couple-role">Mempelai Pria</p>
+          <h3 class="couple-name">Bahrani, S.Tr.T., S.Kom.</h3>
+          <p class="couple-parents">
+            Anak pertama dari<br>
+            <strong>Mustapa</strong><br>
+            &amp; <strong>Rabiatul Adawiyah</strong>
+          </p>
+        </article>
+        <article class="couple-card">
+          <div class="couple-photo-arch">
+            <img src="assets/images/couple/simanisstudio_-_gd_afrida_cewe.jpg" alt="Potret apt. Afrida Noor Hani" width="933" height="1400" loading="lazy" decoding="async">
+          </div>
+          <p class="couple-role">Mempelai Wanita</p>
+          <h3 class="couple-name">apt. Afrida Noor Hani, S.Farm.</h3>
+          <p class="couple-parents">
+            Anak kedua dari<br>
+            <strong>Drs. Akhmad Noor Effendi</strong><br>
+            &amp; <strong>Jarmiah</strong>
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== OUR STORY ====== -->
+  <section id="our-story">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Kisah Kami</span>
+        <h2>Sebuah Perjalanan Menuju Ibadah Terpanjang</h2>
+        <div class="divider"></div>
+      </div>
+      <p class="story-intro gsap-reveal-up">
+        Tidak semua pertemuan direncanakan, dan tidak semua perjalanan berjalan tanpa jarak. Namun, kami percaya bahwa setiap pertemuan memiliki cerita dan setiap doa memiliki waktunya sendiri. Inilah kisah sederhana tentang dua hati yang dipertemukan, saling mengenal, dan akhirnya memilih untuk melangkah bersama dalam ikatan suci pernikahan.
+      </p>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2022</div>
+          <h3 class="timeline-title">Awal Sebuah Pertemuan</h3>
+          <p class="timeline-text">Di Asrama Mahasiswa Demang Lehman, Bandung, menjadi awal cerita kami. Saat itu, Afrida melanjutkan pendidikan profesi apotekernya di Bandung. Sebuah pertemuan sederhana yang kala itu belum pernah kami bayangkan akan menjadi awal dari perjalanan panjang menuju hari istimewa ini.</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2022</div>
+          <h3 class="timeline-title">Mengenal Lebih Dekat</h3>
+          <p class="timeline-text">Hari-hari berlalu dengan cerita sederhana. Menghabiskan waktu bersama, berbincang, menikmati makanan, hingga sesekali mengerjakan tugas kuliah masing-masing. Dari percakapan ringan hingga diskusi tentang kehidupan dan masa depan, perlahan tumbuh rasa nyaman, saling memahami, dan menghargai satu sama lain.</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2023</div>
+          <h3 class="timeline-title">Menyampaikan Kesungguhan</h3>
+          <p class="timeline-text">Seiring berjalannya waktu, tumbuh keyakinan untuk membawa hubungan ini ke arah yang lebih serius. Bahrani menyampaikan niat baik dan kesungguhannya kepada Afrida untuk melangkah bersama, bukan sekadar berbagi cerita, tetapi membangun masa depan dengan tujuan yang sama, dalam ikatan yang diridhai Allah SWT.</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2024&ndash;2025</div>
+          <h3 class="timeline-title">Jarak yang Menguatkan</h3>
+          <p class="timeline-text">Waktu membawa kami pada perjalanan masing-masing. Afrida menjalani pekerjaannya di Rantau, sementara Bahrani melanjutkan perjalanan karier di Jakarta. Jarak dan kesibukan menjadi bagian dari cerita yang harus dijalani. Meski tidak selalu bisa bersama, doa, kepercayaan, dan kesungguhan menjadi penguat untuk tetap menjaga niat baik ini.</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2025</div>
+          <h3 class="timeline-title">Khitbah &amp; Lamaran</h3>
+          <p class="timeline-text">Dengan restu dan doa dari kedua keluarga, niat baik kami semakin menemukan jalannya. Dalam suasana penuh haru dan kebahagiaan, keluarga besar kedua belah pihak dipertemukan untuk mengikat kesungguhan melalui khitbah dan lamaran. Sebuah langkah yang semakin mendekatkan kami pada hari yang selama ini diharapkan.</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2026</div>
+          <h3 class="timeline-title">Menuju Hari yang Dinantikan</h3>
+          <p class="timeline-text">Setelah melewati berbagai cerita, jarak, dan waktu, Bahrani kembali datang menemui keluarga Afrida untuk melanjutkan kesungguhan menuju pernikahan. Kali ini bukan sekadar tentang pertemuan, melainkan tentang kesiapan untuk mengawali kehidupan baru, saling mendampingi, dan bertumbuh bersama.</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">20 Desember 2026</div>
+          <h3 class="timeline-title">Hari Akad Nikah</h3>
+          <p class="timeline-text">Dengan penuh rasa syukur kepada Allah SWT, tibalah hari yang kami nantikan. Hari ketika sebuah perjalanan panjang bermuara pada satu ikrar suci. Kami memohon doa dan kehadiran Bapak/Ibu/Saudara/i untuk menjadi saksi bersatunya dua hati dalam ikatan pernikahan.</p>
+        </article>
+      </div>
+      <div class="story-closing gsap-reveal-up">
+        <blockquote class="story-closing-quote">
+          &ldquo;Bukan tentang siapa yang paling cepat menemukan, melainkan tentang siapa yang Allah takdirkan untuk saling menggenggam hingga akhir perjalanan.&rdquo;
+        </blockquote>
+        <p class="story-closing-sign">Bahrani &amp; Afrida</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== WEDDING DETAILS (AKAD PRIMARY) ====== -->
+  <section id="wedding-details">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Rangkaian Acara</span>
+        <h2>Detail Akad Nikah</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="events-stack">
+        <!-- Primary Event: Akad Nikah -->
+        <article class="akad-primary-card detail-card">
+          <span class="event-badge">Acara Utama</span>
+          <h3>Akad Nikah</h3>
+          <p class="couple-parents">Prosesi pengucapan ijab kabul dan doa restu pernikahan</p>
+
+          <div class="event-meta-grid">
+            <div>
+              <span class="event-meta-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                Hari &amp; Waktu
+              </span>
+              <div class="event-meta-value">Minggu, 20 Desember 2026</div>
+              <div class="event-meta-sub">Pukul 09.00 &ndash; 10.00 WITA</div>
+            </div>
+            <div>
+              <span class="event-meta-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                Lokasi Akad
+              </span>
+              <div class="event-meta-value">Kediaman Mempelai Wanita</div>
+              <div class="event-meta-sub">
+                Jl. Jenderal Sudirman No. 86, Kec. Bungur, Rantau, Kab. Tapin, Kalimantan Selatan<br>
+                <em>(Di belakang Kantor Kecamatan Bungur)</em>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-actions">
+            <a href="https://goo.gl/maps/n8K5R3QJL2eVXoKG9" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Buka Peta Akad Nikah
+            </a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Akad+Nikah+Bahrani+%26+Afrida&dates=20261220T010000Z/20261220T020000Z&location=Kediaman+Mempelai+Wanita%2C+Jl.+Jenderal+Sudirman+No.+86%2C+Kec.+Bungur%2C+Rantau%2C+Kab.+Tapin%2C+Kalimantan+Selatan&details=Akad+Nikah+Bahrani+%26+Afrida.+Petunjuk+lokasi%3A+Di+belakang+Kantor+Kecamatan+Bungur.+Google+Maps%3A+https%3A%2F%2Fgoo.gl%2Fmaps%2Fn8K5R3QJL2eVXoKG9" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M12 14v4M10 16h4"/></svg>
+              Simpan ke Google Calendar
+            </a>
+          </div>
+        </article>
+
+        <!-- Note: Resepsi 2027 -->
+        <article class="resepsi-secondary-card detail-card">
+          <div class="resepsi-info">
+            <h3>Informasi Resepsi</h3>
+            <p>
+              Untuk acara Resepsi Pernikahan insya Allah akan dilaksanakan pada tahun <strong>2027</strong> dengan pemberitahuan waktu dan tempat lebih lanjut.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== COUNTDOWN ====== -->
+  <section id="countdown">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Menuju Hari Bahagia</span>
+        <h2>Hitung Mundur Akad</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="countdown-frame gsap-reveal-scale" id="countdown-frame">
+        <div class="countdown-item">
+          <span class="countdown-number" data-days>00</span>
+          <span class="countdown-label">Hari</span>
+        </div>
+        <span class="countdown-separator" aria-hidden="true"></span>
+        <div class="countdown-item">
+          <span class="countdown-number" data-hours>00</span>
+          <span class="countdown-label">Jam</span>
+        </div>
+        <span class="countdown-separator" aria-hidden="true"></span>
+        <div class="countdown-item">
+          <span class="countdown-number" data-minutes>00</span>
+          <span class="countdown-label">Menit</span>
+        </div>
+        <span class="countdown-separator" aria-hidden="true"></span>
+        <div class="countdown-item">
+          <span class="countdown-number" data-seconds>00</span>
+          <span class="countdown-label">Detik</span>
+        </div>
+      </div>
+      <p id="countdown-status" class="countdown-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ====== GALLERY ====== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Momen Berharga</span>
+        <h2>Galeri Foto</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Lihat foto galeri 1"><div class="gallery-frame"><img src="assets/images/couple/simanisstudio_-_gs_afrida_2.jpg" alt="Potret studio Bahrani dan Afrida" width="1400" height="933" loading="lazy" decoding="async"></div></div>
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Lihat foto galeri 2"><div class="gallery-frame"><img src="assets/images/couple/simanisstudio_-_gs_afrida_3.jpg" alt="Bahrani dan Afrida berdiri berdampingan" width="1400" height="933" loading="lazy" decoding="async"></div></div>
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Lihat foto galeri 3"><div class="gallery-frame"><img src="assets/images/couple/simanisstudio_-_gs_afrida_4.jpg" alt="Potret hangat Bahrani dan Afrida" width="1400" height="933" loading="lazy" decoding="async"></div></div>
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Lihat foto galeri 4"><div class="gallery-frame"><img src="assets/images/couple/simanisstudio_-_gs_afrida_1.jpg" alt="Potret ceria Bahrani dan Afrida" width="1400" height="933" loading="lazy" decoding="async"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Penampil foto galeri">
+    <div class="lightbox-content">
+      <button class="lightbox-close" type="button" aria-label="Tutup galeri">&times;</button>
+      <button class="lightbox-prev" type="button" aria-label="Foto sebelumnya">&lsaquo;</button>
+      <img id="lightbox-img" src="" alt="Foto galeri pernikahan">
+      <button class="lightbox-next" type="button" aria-label="Foto berikutnya">&rsaquo;</button>
+    </div>
+  </div>
+
+  <!-- ====== RSVP ====== -->
+  <section id="rsvp">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Konfirmasi Kehadiran</span>
+        <h2>RSVP</h2>
+        <div class="divider"></div>
+      </div>
+      <form class="rsvp-form gsap-reveal-up" id="rsvp-form" novalidate>
+        <div class="form-group">
+          <label for="rsvp-name">Nama Lengkap</label>
+          <input type="text" class="form-control" id="rsvp-name" name="rsvp-name" placeholder="Masukkan nama lengkap Anda" required>
+        </div>
+        <div class="form-group">
+          <label id="rsvp-attendance-label">Konfirmasi Kehadiran</label>
+          <div class="rsvp-radio-group" role="radiogroup" aria-labelledby="rsvp-attendance-label">
+            <div class="rsvp-radio">
+              <input type="radio" id="attend-yes" name="attendance" value="hadir">
+              <label for="attend-yes">Insya Allah Hadir</label>
+            </div>
+            <div class="rsvp-radio">
+              <input type="radio" id="attend-no" name="attendance" value="tidak">
+              <label for="attend-no">Berhalangan Hadir</label>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="rsvp-guests">Jumlah Tamu</label>
+          <select class="form-control" id="rsvp-guests" name="rsvp-guests">
+            <option value="1">1 Orang</option>
+            <option value="2">2 Orang</option>
+            <option value="3">3 Orang</option>
+            <option value="4">4 Orang</option>
+            <option value="5">5 Orang</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="rsvp-message">Ucapan &amp; Doa</label>
+          <textarea class="form-control" id="rsvp-message" name="rsvp-message" placeholder="Tuliskan doa restu untuk kedua mempelai..." rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="rsvp-allergy">Catatan / Alergi Makanan (opsional)</label>
+          <input type="text" class="form-control" id="rsvp-allergy" name="rsvp-allergy" placeholder="Contoh: seafood, kacang">
+        </div>
+        <p id="rsvp-error" class="form-error-msg" role="alert" aria-live="polite"></p>
+        <button type="submit" class="btn btn-gold w-full">Kirim Konfirmasi via WhatsApp</button>
+      </form>
+
+      <div class="rsvp-success" id="rsvp-success" aria-live="polite">
+        <svg class="rsvp-success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="m8.5 12.5 2.5 2.5 4.5-5"/>
+        </svg>
+        <h3>Jazakumullahu Khairan</h3>
+        <p class="rsvp-success-text">Konfirmasi kehadiran Anda telah diteruskan ke WhatsApp. Terima kasih atas doa dan perhatian Anda.</p>
+        <button type="button" id="rsvp-reset-btn" class="btn btn-outline btn-sm" style="margin-top: 1.25rem;">Ubah Konfirmasi</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== LOCATION ====== -->
+  <section id="location">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Petunjuk Arah</span>
+        <h2>Lokasi Akad Nikah</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="location-wrapper gsap-reveal-up">
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps?q=Jalan+Jenderal+Sudirman+No.+86,+Bungur,+Rantau,+Kabupaten+Tapin,+Kalimantan+Selatan&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta Lokasi Kediaman Mempelai Wanita, Kec. Bungur, Rantau"></iframe>
+        </div>
+        <div class="location-buttons">
+          <a href="https://goo.gl/maps/n8K5R3QJL2eVXoKG9" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            Buka Google Maps
+          </a>
+          <a href="https://waze.com/ul?q=Jalan+Jenderal+Sudirman+No.+86+Bungur+Rantau+Tapin+Kalimantan+Selatan&navigate=yes" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Navigasi Waze
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== GUEST BOOK ====== -->
+  <section id="guestbook">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Doa &amp; Harapan</span>
+        <h2>Buku Tamu</h2>
+        <div class="divider"></div>
+      </div>
+      <form class="guestbook-form gsap-reveal-up" id="guestbook-form">
+        <input type="text" class="form-control" name="gb-name" placeholder="Nama Anda" required>
+        <textarea class="form-control" name="gb-message" placeholder="Tulis ucapan &amp; doa terbaik Anda..." rows="3" required></textarea>
+        <button type="submit" class="btn btn-sage">Kirim Ucapan</button>
+      </form>
+      <div id="guestbook-messages" class="guestbook-messages"></div>
+    </div>
+  </section>
+
+  <!-- ====== GIFT REGISTRY ====== -->
+  <section id="gift">
+    <div class="container">
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Tanda Kasih</span>
+        <h2>Hadiah Pernikahan</h2>
+        <div class="divider"></div>
+      </div>
+      <p class="gift-intro gsap-reveal-up">
+        Kehadiran serta doa restu Bapak/Ibu/Saudara/i merupakan karunia terindah bagi kami. Namun apabila berkenan memberikan tanda kasih, dapat disalurkan melalui tautan rekening berikut:
+      </p>
+      <div class="gift-grid">
+        <div class="gift-card card card-gold">
+          <svg class="gift-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>
+          </svg>
+          <h4>Bank BCA</h4>
+          <p class="gift-name">a.n. Bahrani</p>
+          <div class="gift-number">7773067963</div>
+          <div>
+            <button type="button" class="copy-btn" data-copy="7773067963">Salin Rekening</button>
+          </div>
+        </div>
+        <div class="gift-card card card-gold">
+          <svg class="gift-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>
+          </svg>
+          <h4>Bank Mandiri</h4>
+          <p class="gift-name">a.n. Afrida Noor Hani</p>
+          <div class="gift-number">310017605588</div>
+          <div>
+            <button type="button" class="copy-btn" data-copy="310017605588">Salin Rekening</button>
+          </div>
+        </div>
+        <div class="gift-card card card-gold">
+          <svg class="gift-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>
+          </svg>
+          <h4>Bank BRI</h4>
+          <p class="gift-name">a.n. Bahrani</p>
+          <div class="gift-number">04051042942509</div>
+          <div>
+            <button type="button" class="copy-btn" data-copy="04051042942509">Salin Rekening</button>
+          </div>
+        </div>
+      </div>
+      <div class="gift-shipping-wrap gsap-reveal-up">
+        <div class="card card-gold gift-shipping-card">
+          <h4 class="gift-shipping-title">Pengiriman Kado</h4>
+          <p class="gift-shipping">
+            Bahrani &amp; Afrida<br>
+            Jl. Jendral Sudirman No. 123, RT 003 / RW 000, Rangda Malingkung<br>
+            Kec. Tapin Utara, Kab. Tapin, Kalimantan Selatan 71111
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CLOSING DOA & SHARE ====== -->
+  <section id="share">
+    <div class="container">
+      <div class="closing-doa gsap-reveal-up">
+        <p class="closing-doa-arabic" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+        <p class="closing-doa-translation">
+          &ldquo;Semoga Allah memberkahimu di waktu bahagia dan memberkahimu di waktu susah, serta semoga Allah mempersatukan kalian berdua dalam kebaikan.&rdquo; (HR. Abu Dawud)
+        </p>
+        <p class="closing-thanks">
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu. Wassalamualaikum Warahmatullahi Wabarakatuh.
+        </p>
+      </div>
+
+      <div class="section-title gsap-reveal-up">
+        <span class="label">Bagikan Kabar Bahagia</span>
+        <h2>Bagikan Undangan</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="share-buttons gsap-reveal-up">
+        <button type="button" class="share-btn whatsapp" id="share-wa">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Bagikan via WhatsApp
+        </button>
+        <button type="button" class="share-btn copy-link" id="share-copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          Salin Tautan
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <div class="footer-names">Bahrani &amp; Afrida</div>
+    <p>Akad Nikah &middot; 20 Desember 2026</p>
+  </footer>
+
+  <!-- ====== MUSIC PLAYER WIDGET ====== -->
+  <div class="music-widget">
+    <button type="button" class="music-btn" id="music-toggle" aria-label="Putar musik latar">
+      <div class="vinyl"></div>
+    </button>
+  </div>
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop preload="none">
+    <source src="assets/audio/wedding-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/rsvp.js"></script>
+  <script src="js/guestbook.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

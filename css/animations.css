@@ -1,0 +1,89 @@
+/* ============================================
+   MODERN ISLAMIC WEDDING EDITORIAL — Animations
+   Restrained, Graceful & Motion-Safe
+   ============================================ */
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes countPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+@keyframes vinylSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes floatGentle {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, -6px); }
+}
+
+@keyframes gentleZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.04); }
+}
+
+@keyframes kenBurns {
+  0% { transform: scale(1) translate3d(0, 0, 0); }
+  100% { transform: scale(1.06) translate3d(0, -1%, 0); }
+}
+
+/* --- IntersectionObserver Editorial Reveal --- */
+html.js-observer-ready .editorial-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+html.js-observer-ready .editorial-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-observer-ready .editorial-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* --- GSAP Safe Reveal Classes (only hidden when GSAP is active & motion allowed) --- */
+html.js-gsap-ready .gsap-reveal {
+  opacity: 0;
+  visibility: hidden;
+}
+
+html.js-gsap-ready .gsap-reveal-up {
+  opacity: 0;
+  transform: translateY(28px);
+  visibility: hidden;
+}
+
+html.js-gsap-ready .gsap-reveal-scale {
+  opacity: 0;
+  transform: scale(0.95);
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-gsap-ready .gsap-reveal,
+  html.js-gsap-ready .gsap-reveal-up,
+  html.js-gsap-ready .gsap-reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+  }
+}

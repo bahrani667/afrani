@@ -1,0 +1,17 @@
+{
+  "name": "Undangan Akad Nikah — Bahrani & Afrida",
+  "short_name": "B & A Akad",
+  "description": "Undangan Akad Nikah Digital Bahrani, S.Tr.T., S.Kom. & apt. Afrida Noor Hani, S.Farm. — 20 Desember 2026",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#B89352",
+  "icons": [
+    {
+      "src": "assets/images/couple/simanisstudio_-_gs_afrida_2.jpg",
+      "sizes": "1400x933",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
